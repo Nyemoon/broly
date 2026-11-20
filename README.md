@@ -85,6 +85,7 @@ vm-lab/
 ├── scripts/
 │   └── lab.sh             # up, status, ssh, snapshot, start, reset, destroy
 ├── .gitignore             # nunca versionar discos, imagens e chaves privadas
+├── LICENSE                # Licença MIT
 └── README.md
 ```
 
@@ -538,4 +539,4 @@ Estas escolhas simplificam o laboratório e **não devem ser copiadas para servi
 
 ## Licença
 
-MIT. Veja o arquivo `LICENSE`, quando existir.
+Distribuído sob a licença **MIT**. Consulte o arquivo [LICENSE](./LICENSE) para mais detalhes.
