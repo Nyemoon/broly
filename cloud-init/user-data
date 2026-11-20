@@ -1,0 +1,9 @@
+#cloud-config
+hostname: lab-vm
+ssh_pwauth: false
+users:
+  - name: deploy
+    shell: /bin/bash
+    sudo: ALL=(ALL) NOPASSWD:ALL
+    ssh_authorized_keys:
+      - ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDHRhkMgNs/Lf5/cv8bVgiTk6jhHLJYqZ6cUmTgb3MN8 lab-vm

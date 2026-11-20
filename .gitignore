@@ -1,0 +1,5 @@
+.venv/
+*.qcow2
+*.img
+*.key
+id_*
