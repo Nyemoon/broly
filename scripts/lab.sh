@@ -95,7 +95,7 @@ cmd_up() {
     --disk path="$DISK" \
     --import \
     --os-variant ubuntu24.04 \
-    --network network=default \
+    --network network=default,mac=52:54:00:00:00:10 \
     --cloud-init user-data="$USER_DATA" \
     --graphics none \
     --noautoconsole
