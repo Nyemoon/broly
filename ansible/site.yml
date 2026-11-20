@@ -1,0 +1,25 @@
+- name: Preparar a lab-vm
+  hosts: lab
+  become: true
+  tasks:
+    - name: Instalar pacotes básicos
+      ansible.builtin.apt:
+        name:
+          - tree
+          - htop
+          - curl
+        state: present
+        update_cache: true
+        cache_valid_time: 3600
+
+    - name: Criar arquivo de identificação do laboratório
+      ansible.builtin.copy:
+        dest: /etc/lab-vm.txt
+        content: "Gerenciada pelo Ansible\n"
+        mode: "0644"
+
+    - name: Garantir que o SSH está ativo
+      ansible.builtin.service:
+        name: ssh
+        state: started
+        enabled: true
